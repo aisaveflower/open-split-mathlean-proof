@@ -1,4 +1,4 @@
-# Quickstart
+﻿# Quickstart
 
 A verifiable Lean 4 gap-desk: one hard theorem is decomposed into Lean-checked
 sub-goals, dispatched to agents (Coordinator / Cutter / Builder / Strengthener),
@@ -33,7 +33,7 @@ git-ignored notes file); **no key is stored in this repository**.
 ```powershell
 # ingest a formal statement
 python -m lean4_gapdesk.cli ingest `
-  --statement "def target_theorem : Prop := ∀ x : ℝ, x ^ 2 + 1 ≥ x" `
+  --statement "def target_theorem : Prop := âˆ€ x : â„, x ^ 2 + 1 â‰¥ x" `
   --title demo --slug demo
 
 # run the multi-agent search (cut-first, 4 builders, 40 min deadline)
@@ -65,3 +65,4 @@ The real-Lean tests are skipped unless `DQ_SKIP_LEAN` is unset.
 - `.gitignore` excludes `.env`, `*.key`, `_workspace/`, `.lake/`, logs and
   `llm-trace.jsonl`.
 - Never commit `DEEPSEEK_API_KEY` or any token; pass it through the environment.
+
