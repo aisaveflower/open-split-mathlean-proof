@@ -7,8 +7,6 @@ Decompose a theorem into machine-checked sub-goals, strengthen the stuck core, a
 [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776ab)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
-> 中文一句话：把高难度数学题拆成 **Lean 4 可验证的子任务**，用多智能体并行证明，卡住时允许系统**强化命题**而不是反复拆同一个核心；每一步都由 Lean 编译器和 axiom 审计裁决。
-
 ---
 
 ## Why this exists
