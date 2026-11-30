@@ -1,7 +1,7 @@
-# Open Lean Gap Desk
+# Open Split MathLean Proof
 
-**An open, Lean-verified task desk for hard mathematics.**  
-Decompose a theorem into machine-checked sub-goals, strengthen the stuck core, and let a pool of agents prove the pieces. Nothing counts until `lake build` says so.
+**An open, Lean-verified system for splitting hard mathematics into machine-checked sub-goals.**  
+Split a theorem into verified reductions, strengthen the stuck core, and let a pool of agents prove the pieces. Nothing counts until `lake build` says so.
 
 [![Lean 4](https://img.shields.io/badge/Lean-4.33-6a4c93)](https://lean-lang.org/)
 [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776ab)](https://www.python.org/)
@@ -103,8 +103,8 @@ The worker pool is event-driven, not round-barrier-driven:
 ## Quickstart
 
 ```powershell
-git clone https://github.com/aisaveflower/open-lean-gapdesk.git
-cd open-lean-gapdesk
+git clone https://github.com/aisaveflower/open-split-mathlean-proof.git
+cd open-split-mathlean-proof
 pip install -r requirements.txt
 
 $env:DEEPSEEK_API_KEY = "..."          # or DQ_API_KEY
